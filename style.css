@@ -1,0 +1,271 @@
+    @font-face{
+    src: url(fact-narrow_freefontdownload_org/fact-narrow.woff);
+    font-family: fact narrow;
+}
+
+body{
+    font-family: fact narrow;
+    background: #f9fbff;
+}
+    
+    
+    .contenedor {
+      font-family: fact narrow;
+      width: 80%; height: 70%;
+      background-color: lightblue;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+      padding: 3%;
+      margin-top: 20px;
+      margin-bottom: 7%;
+      
+    }
+
+    /* ====== Por defecto: CELULAR ====== */
+    .contenedor {
+      width: 70%; height: 60%;
+
+    }
+
+    /* ====== TABLETA ====== */
+    @media (min-width: 768px) {
+      .contenedor {
+        background: lightgreen;
+        font-size: 20px;
+      }
+    }
+
+    /* ====== COMPUTADORA ====== */
+    @media (min-width: 1024px) {
+      .contenedor {
+        background: lightcoral;
+        width: 60%; height: 70%;
+      }}
+
+    /* empezamos con ya la bitacora pipipi*/
+
+    .menuInicial{
+    margin: -1%;
+    width: auto;
+    height: 73px;
+    position:sticky;
+    top:0;
+    overflow: hidden;
+    background-color: #ffffff;
+    color: #ffffff;
+    z-index: 3;
+    }
+
+.IconoPrinc{
+    margin-left: 3.5%;
+}
+.c{
+  margin-top: 5px;
+}
+
+.m{
+  margin-top: 2px;
+}
+.selecc
+{
+    text-align: right;
+    float: left;
+    margin-top: -75px;
+    margin-left: 45%;
+}
+
+a{
+    text-decoration: none; color: #000000;
+}
+
+.abajo{
+        margin-bottom: -100px;
+     }
+
+.texesp{
+    margin-left: 17px; 
+    margin-top: 50px;
+    color: black;
+    transition: color 0.3s ease;
+}
+
+  .texesp:hover {
+    color: orange;
+  }
+
+.tipografia{
+    font-family: fact narrow;
+    font-size: 1.3rem;
+}
+
+    @media (min-width: 768px){
+        .tipografia{
+    font-size: 1.7rem;
+    }
+    }
+    @media (min-width: 1024px){/*compu*/
+       .tipografia{
+    font-size: 2rem;
+    }} 
+.textoArri{
+    text-align: center;
+    margin-bottom: 5%;
+}
+
+.cajas{
+            margin-left: auto;
+            margin-right: auto;
+            display: block;
+            width: 70%;
+            height: 200px;
+            background-color: blue;
+        }
+ 
+        @media (max-width: 600px) {
+            .cajas{
+            color: black;
+            background-color: rgb(137, 249, 62);
+        }
+ 
+        }
+.mascara {
+    mask-size: 90%;
+    mask-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Logo_NIKE.svg/1200px-Logo_NIKE.svg.png);
+    mask-repeat: no-repeat;
+        }
+        
+/*empieza la presentcion y asi*/
+
+.general{
+      font-family: fact narrow;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    background: #f9fbff;
+
+}
+
+.carrusel {
+      position: relative;
+      width: 80%;
+      margin-top: 7%;
+      max-width: 1000px;
+      overflow: hidden;
+    }
+
+    .carrusel img {
+      width: 100%;
+      display: none;
+    }
+
+    .carrusel img.active {
+      display: block;
+      animation: fade 0.8s;
+    }
+
+    @keyframes fade {
+      from { opacity: 0.4; }
+      to { opacity: 1; }
+    }
+
+    .boton {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(57, 57, 57, 0.502);
+      color: white;
+      border: none;
+      padding: 12px;
+      cursor: pointer;
+      border-radius: 50%;
+      font-size: 18px;
+    }
+
+    .boton:hover {
+      background: rgba(87, 87, 87, 0.356);
+    }
+
+    .prev { left: 10px; }
+    .next { right: 10px; }
+
+
+
+
+
+/*seccion el ojo que te sigue buuuuu*/
+
+ 
+        .bodys {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #000000;
+            overflow: hidden;
+        }
+
+        .eye {
+            position: relative;
+            width: 300px;
+            height: 300px;
+            background-color: white;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+        }
+
+        .pupil {
+            position: absolute;
+            width: 30px;
+            height: 90px;
+            background-color: rgb(0, 0, 0);
+            border-radius: 50%;
+            transition: transform 0.1s ease-out;
+            z-index: 4;
+        }
+        .pupil:hover{
+            background-color: rgba(255, 255, 255, 0.377);
+        }
+    
+
+        .disfraz{
+            z-index: 2;
+            position: absolute;
+            margin-left: -10px;
+        }
+
+/*ilustracion codigo*/
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+    .bodyt {
+      font-family: Arial, sans-serif;
+      height: 200vh; /* scroll de prueba */
+    }
+
+    .parallax-container {
+      position: relative;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    .layer {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      will-change: transform;
+    }
+
+    .layer img {
+      max-width: 100%;   /* se adapta al ancho de la pantalla */
+      height: auto;      /* mantiene proporción */
+    }
